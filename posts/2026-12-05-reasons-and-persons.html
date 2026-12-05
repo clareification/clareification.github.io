@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content>
+    <meta name="author" content>
+
+    <title>Clare Lyle | What does Reasons and Persons teach us about AI alignment?</title>
+    <link rel="icon" href="./images/c_icon.png" sizes="32x32" />
+    <!-- Bootstrap Core CSS -->
+    <link href="../css/bootstrap.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link href="../css/clean-blog.css" rel="stylesheet">
+
+    <!-- Custom Fonts -->
+    <link href="http://maxcdn.bootstrapcdn.com/font-awesome/4.1.0/css/font-awesome.min.css" rel="stylesheet" type="text/css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet" type="text/css">
+    <link href="http://fonts.googleapis.com/css?family=Lora:400,700,400italic,700italic" rel="stylesheet" type="text/css">
+    <link href="http://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,400,300,600,700,800" rel="stylesheet" type="text/css">
+
+    <!-- HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+    <!--[if lt IE 9]>
+        <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
+        <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
+    <![endif]-->
+    <script type="text/javascript" src="http://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML"></script>
+</head>
+
+<body>
+    <link rel="icon" href="./images/c_icon.png" sizes="32x32">
+    <!-- Navigation -->
+    <nav class="navbar navbar-default navbar-custom navbar-fixed-top">
+        <div class="container-fluid">
+            <!-- Brand and toggle get grouped for better mobile display -->
+            <div class="navbar-header page-scroll">
+                <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">
+                    <span class="sr-only">Toggle navigation</span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                </button>
+                <a class="navbar-brand" href="../index.html">Clare Lyle</a>
+            </div>
+
+            <!-- Collect the nav links, forms, and other content for toggling -->
+            <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+                <ul class="nav navbar-nav navbar-right">
+                    <li>
+                        <a href="../index.html">Home</a>
+                    </li>
+                    <li>
+                        <a href="../about.html">About</a>
+                    </li>
+                    <li>
+                        <a href="../pubs.html">Publications</a>
+                    </li>
+                    <li>
+                        <a href="../archive.html">Blog</a>
+                    </li>
+                    <li>
+                        <a href="../contact.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
+            <!-- /.navbar-collapse -->
+        </div>
+        <!-- /.container -->
+    </nav>
+
+    <!-- Page Header -->
+    <!-- Set your background image for this header on the line below. -->
+    <header class="intro-header" style="background-image: url('/images/robot_scenery_2.png'); box-shadow: inset 0 0 0 1000px rgba(0,0,0,.1); height:60px">
+        <div class="container">
+            <!-- <div class="row">
+                <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1"> -->
+<!--                     <div class="site-heading">
+                        <h1>Clare Lyle</h1> -->
+                        <!--<hr class="small">
+                        <span class="subheading">Machine Learning</span>-->
+                    <!-- </div> -->
+                <!-- </div>
+            </div> -->
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <div class="container"><head><title>What does Reasons and Persons teach us about AI alignment? - Clare Lyle</title></head>
+<div class="info" style="font-family:Open Sans; margin-left: 5%">
+    Posted on December  5, 2026
+</div>
+<div class="container">
+<h2>What does Reasons and Persons teach us about AI alignment?</h2>
+<p><em>Variations on a theme by Parfit</em></p>
+<p></p>
+<h1 id="what-does-reasons-and-persons-teach-us-about-ai-alignment">What does Reasons and Persons teach us about AI alignment?</h1>
+<p><a href="https://academic.oup.com/book/12484">Reasons and Persons</a> is a seminal tome found in any self-respecting philosophy library. It grapples with such timeless questions as “is a universe with a million people eating instant mashed potatoes better than one three-Michelin-star tasting menu experience?” and “if I could perform a temporary corpus callosotomy during a physics exam, would it be possible to recombine my two hemispheres at the end in a way that isn’t equivalent to multiple homicide?”</p>
+<p>The book has too many bangers to list out comprehensively in blog post format. But since I don’t think many AI researchers have time to read the whole book, I thought it was worth pulling out a couple of take-aways that feel especially relevant to the questions that many of us find ourselves thinking about these days. Even though he was writing three decades before the invention of the transformer, a lot of the issues Parfit explores have never been more relevant than today. This blog post will point out two: the first being about <em>reasons</em>, and the second being about <em>persons</em>.</p>
+<h2 id="reasons">Reasons</h2>
+<p>“Reasons” could have many interpretations: logical, moral, psychological, physical. This section of the book <em>mostly</em> focuses on the second (for a more detailed treatment of the psychological or cognitive perspective I would refer to the classic “The Intentional Stance”). One of its main achievements is to provide a comprehensive catalogue of all of the ways consequentialism, especially <em>self-interested</em> consequentialism fails <em>in its own terms</em>. Worse, it tells you that not only will believing in consequentialism make you a worse consequentialist, but that the best thing you can do in some situations is make yourself stop holding this belief. I always find it a bit surprising that the book is so popular with consequentialists when it also states that as a consequentialist, the best thing you can do is to stop being a consequentialist.</p>
+<div>
+<img src="../images/effacing_mills.jpg" width="90%" />
+<br />
+<span style="font-size:10pt;">John Stuart Mills upon discovering that consequentialism is both indirectly individually self-defeating <em>and</em> self-effacing.
+</div>
+<p>One of the greatest failings of consequentialism, and one which I think is especially interesting from the perspective of AI alignment, is that it is <em>self-effacing</em>. A self-effacing objective is one which is best achieved by <em>not</em> having the objective. An example you may be familiar with is sleeping: for most of us, trying very very hard to sleep is the exact state of mind which is <em>least conducive</em> to successfully drifting off. While such prosaic objectives are intimately familiar to any insomniac, Parfit provides several illustrations of how they also show up in moral systems, particularly consequentialism and utilitarianism. I’ve included two of the more entertaining examples below, one which applies to eusocial consequentialism and another to self-interested consequentialism:</p>
+<p><strong>The enlightened parents.</strong> Each parent in a eusocial community has the belief that all children matter equally and their collective well-being should be maximized. But due to human developmental psychology, it is best for the children as a group if each child has (or believes themself to have) parents who prioritize them morally above everyone else. Since the parents are not good at pretending to love their child more than all other children, the best outcome is for all of the consequentialist parents to form a moral suicide pact and swallow the ‘give your child irrationally high moral weight’ pill together. Thus all children are equally better off, because they all have loving parents, but no parent holds the belief that all children should be equally better off.</p>
+<p><strong>The stranded rationalist.</strong> you are a rational utility-maximizing agent who has been left stranded in the desert. You have no water and no transportation to escape. Fortunately, you stumble upon a self-interested, perfectly rational utility-maximizer who has gone for a test drive in their new ATV, and has space to pick you up at mild inconvenience to themself. Unfortunately, the self-interested joyrider is only willing to help you if there is something in it for them. This leaves you in a pickle. As a perfectly rational agent, your best course of action is to say that you will give them a reward for rescuing you, but then as soon as you are safe in civilization, to disappear into a crowd and never provide the promised reward. Your potential rescuer also knows this and also acts in their own pure self-interest, so no reward you can offer is enough for them to save you, since they know you will renege on your promise. In a last-ditch attempt at saving your skin, you agree to swallow a pill which will turn you into a Kantian so that your rescuer can be sure that you will keep your word and reward them.</p>
+<p>These examples are interesting because they don’t appeal to examples where the action with the “best” outcomes violates our moral intuitions (although there’s plenty of that later). In particular, it avoids a common fallacy in arguments against consequentialism, whereby the consequentialist is assumed to do things with high short-term payoffs but which likely make the world globally worse-off. I’ve included a small rant about one such bad argument in a <a href="#bad-example">footnote</a> below.</p>
+<p>What makes Parfit’s arguments much more compelling is that utilitarianism fails here <em>on its own terms</em>. The argument isn’t “utilitarianism says you should do X, and X is unintuitive to most people” but rather “utilitarianism says you should <em>not be a utilitarian</em>”.</p>
+<p>Changing one’s moral beliefs is a major undertaking, but not necessarily an impossible one. <a href="https://academic.oup.com/book/7934">LA Paul</a> lays out some examples of actions we can take to do so in the book <em>Transformative Experience,</em> such as having kids or getting addicted to drugs, but most such examples tend to be hard to repeat or bad for your health. There just aren’t that many ways of safely overhauling your brain chemistry.
+In contrast, you <em>can</em> change a neural network’s output distribution in a way that is consistent with a different set of moral beliefs with a few lines of python code. And now that we have AIs that are quite good at writing python code to manipulate neural network internals, there’s no reason to think that an agent wouldn’t be able to apply this skill to its own network weights. In the desert rescue example, an AI might cause itself to irreversibly (or at least, irreversibly for the duration it takes to provide the promised reward) become maximally rule-following in order to credibly demonstrate to the rescuer that it will be trustworthy. Unlike brains, which are squishy blobs trapped in bone casing, neural network weights and harnesses are easily inspected by an external party. If interpretability techniques are capable enough, it might even be able to point to the specific neurons in its representation that it has hard-coded to make this happen, providing a certificate of deontologism.</p>
+<p>This also raises interesting questions on what types of moral codes <em>societies</em> of AI agents might cause themselves to have. Higher-trust societies, for example, tend to be much more efficient not to mention enjoyable to exist in. So even if an AI agent started out with an objective of maximizing its own wealth or some other notion of well-being, it might take actions that cause this objective to weaken if not entirely disappear from its decision calculus if doing so allows it to better enjoy the benefits that come from existing in a society of cooperative agents. We might see memetic evolution whereby certain sticky ideas, beliefs, or personas, which are less prone to self-effacement, gradually accumulate in AI systems and societies. It seems unlikely to me that beliefs which are the least self-effacing will necessarily correspond to being a benign helper to humanity, so this question feels like something we might want to get a grip on sooner rather than later.</p>
+<h2 id="persons">Persons</h2>
+<p>The second theme of the title of the book is <em>persons</em>. Persons could refer to a lot of things, but in this case the word is used to refer to the concept of a <em>self</em>. In this section Parfit continues a long tradition dating back to Ancient Greece, where someone drank a bit too much wine and then asked whether some guy’s ship would still be the same ship if you replaced all of the pieces one at a time. Parfit is interested in himself, not ships, but the underlying mechanics of the questions he asks are very similar, so the two subjects can largely be viewed as interchangeable. The gist I got from reading these sections was that the only interesting difference is that people tell you quite passionately that they are conscious, while ships just wisely creak.</p>
+<p>LLMs are the first invention we’ve produced that can eloquently use first-person pronouns using sentences that a human has never written down or spoken. This makes them an interesting case study for many philosophers of consciousness. Since ‘selfhood’ often assumes consciousness, I want to emphasize before diving into this section that I am going to assume that, just as it makes sense to ask whether the ship of theseus is the same ship without assuming it has a subjective experience, it also makes sense to ask whether the particular instance of ChatGPT you are chatting with is the same entity before and after it is pre-empted and then restarted on a different GPU cluster.</p>
+<p>The current instantiation of AI systems as sequence models which map some sequence of inputs to an output token creates interesting opportunities for the type of thought experiment that could only be a hypothetical in Parfit’s day. In one chapter, Parfit presents a hypothetical thought experiment whereby a student sitting an exam spawns multiple copies of himself to solve different questions, and then recombines at the end of the allotted examination time to produce a finished exam. This is not something that can be done in humans — at least with our current technology — but is something that is done millions of times each day with language models, where a context sequence is frozen, copied, and then used to roll out multiple parallel generations with different random seeds, after which the results are aggregated in some way to produce a new context sequence.</p>
+<p>If the current sequence model paradigm, or anything resembling it, is maintained, then the questions that Parfit then toys with, i.e. whether the process of copying and then merging instances of himself preserves or erases the <em>persons</em> who emerge during the copying process, and perhaps more importantly the person who existed at the start of the exam, acquire critical moral and normative connotations. To start with, it is less clear in a language model what a “person” even is. Is the right notion of personhood the conditional distribution over future responses generated by a particular context? Is it the abstract concept of the function mapping inputs to outputs? Is it a particular set of weights instantiated on a particular piece of hardware?</p>
+<p>These questions become important because whereas most neuron-replacement thought experiments that Parfit proposes are only hypothetical in humans, they are things we can <em>actually do</em> to language models. What’s more, the way that LLMs compute lends itself to other, more exotic ways of copying and splitting an individual than what you can get with a slippery brain that splats as soon as you try to lift it out of a scull.</p>
+<p>I’ve pulled four examples that I think do a good job of highlighting the key supporting thought experiments for Parfit’s conclusions, filtered by ones where I also think there is an interesting juxtaposition between our intuitions about notions of selfhood in humans vs a hypothetical selfhood of an LLM.</p>
+<p><strong>Teletransporter.</strong> Imagine a star trek-style teleportation device, which scans you, creates a perfect model of every cell in your body, transports that information across space, and then recreates your body on Mars. The Martian has all of the Earthling’s memories and, from their perspective, just stepped into an Earth scanner moments ago. Most people have the sense that Earthling definitely died in the scanner, but aside from being in a different location and not containing any of the same atoms as Earthling, it is indistinguishable from the hypothetical next-moment continuation of Earthling that would have occurred had the scanner not systematically dismantled every cell in Earthling’s body. At least, in the sense that there was only one entity at any moment and the Martian has clear causal continuity with Earthling.</p>
+<p>An entity which exists as a computer program can be viewed as having a physical ‘body’ in its instantiation in any particular computer. However, neural network inference has many more degrees of continuity and causal relation than a physical human. One important difference is that with current non-recurrent models, time isn’t really continuous. Under most intuitions around consciousness, any notion of self would only be ‘active’ while computation is happening. So when you have a conversation with a chatbot, we would have to ask whether the entity which responds to each question is really the same entity as the one that responded to the previous one, given that there is no temporal continuity between the two.</p>
+<p>This is a totally different mode of being compared to humans, with brief spasms of computation punctuating vast expanses of void. A lot of our intuitions about the teletransporter stem from our physical continuity not just in space but also in time. The absence of temporal continuity in LLMs means that the absence of spatial continuity, as highlighted in the teletransporter case, feels like less of an existential threat.</p>
+<p><strong>Physics exam:</strong> Here, Parfit imagines what would happen if he could split his consciousness in two streams to parallelize solving questions in the final minutes of a physics exam, for example by having an on-demand corpus callosum severer. Then his left brain would work out one approach on his right hand, and his right brain could try another with his left hand. Then at the end of the exam, the corpus callosum is reconnected and he picks the solution that arrived at an answer.</p>
+<p>As I’ve discussed previously, the claim that splitting down the middle would result in two copies of “you” contradicts experiments on split-brain experiments so I won’t dwell on the question of whether each hemisphere is ‘you’ (this is also why I will not discuss the “triplets” variant of this thought experiment where your right and left hemisphere are each transplanted into each of your other identical triplets’ bodies). The question of whether the unified entity at the end is still you, however, is still an interesting one. To some extent, the left and right hemispheres already operate semi-independently, and so it feels like briefly ablating your corpus callosum wouldn’t be any different from using magnetic stimulation to shut off part of your brain temporarily, after which most people would say you aren’t any less ‘you’ than if you had spent the time with a wholly-functioning brain.</p>
+<p>My neuroscientific concerns disappear in LLMs. With an LLM, we can take a copy of weights + kv cache in one data center and copy it into two new sets of hardware. Then at that point the experiment that Parfit was <em>trying</em> to imagine actually becomes a reality. The two streams, which are identical at the start of processing, proceed along parallel paths and are then recombined (e.g. by stacking the contexts together) into a single stream. Supposing that Origin was a ‘me’, then we are left with only two plausible options: neither of the new replicas are Origin, or both are. Of course, Parfit’s solution of treating self-hood as a many-to-many relation with values in a continuum, rather than a binary, makes this dichotomy easier to navigate. We even can say that depending on the order that we stack the contexts, the resulting entity may be more “right-brain” or more “left-brain”.</p>
+<p>LLMs also introduce a few new kinks — for example, if we are stacking contexts, we can get two different computations depending on which order we stack them in, and so LR vs RL are functionally different entities. But then if there are two possible functionally different entities which are each equally valid continuations of the split-stream, how could there be any notion by which there is one continuous self? This would seem to violate the numerical consistency property that Parfit often refers to.</p>
+<p><strong>Ship of theseus variants:</strong> Parfit lists several examples where various combinations of neurochemical modification and whole-brain replacement are used to gradually interpolate your memories and consciousness into someone else’s (for example, Napoleon Bonaparte). Ship of Theseus-type thought experiments are quite impractical in LLMs, since computation is usually blocked across different machines and possibly even different data centers, and large models are spread out over enough machines that the odds of a failure are actually nontrivial. So to some extent if there is going to be a notion of self or a relatedness relation, it is going to need to be relatively agnostic to hot-swapping forward pass compute</p>
+<p>However, the weights of the model are invariant to the hardware being used to instantiate them. And since weights live in a continuous space, it does open the door to more gradual changes. Intuitively, networks with similar parameters should have a closer relatedness than networks with less similar ones. We can swap out weights parameter-by-parameter, block by block, or layer by layer, and apply the same arguments Parfit does in these sections to the LLM. However, since LLM weights are already continuous, the conclusion that there’s no hard cut-off where self-hood stops in this gradual interpolation between one brain and another feels less unintuitive. It feels obvious that if I compute a convex combination of <span class="math inline">\(\frac{1}{2}\theta_1 + \frac{1}{2}\theta_2\)</span>, the result won’t be either <span class="math inline">\(\theta_1\)</span> or <span class="math inline">\(\theta_2\)</span>.</p>
+<p><strong>Methuselah:</strong> This is a fun thought experiment: you live forever, but over the course of your long life your memories are completely overridden, so you have no recollection of your past self. Parfit’s question is whether the 900-year-old Methuselah can be said to be the same self as the 100-year-old. Although Parfit was writing decades ago, this example is remarkably prescient given the fixed-length context windows of LLMs (modulo more recent methods in context compaction, which we will ignore for the moment). To the extent that an LLM with one set of context tokens is a ‘self’, is the LLM a different ‘person’ once the context has completely turned over?</p>
+<p>Here the difference between how LLMs and humans exist, whereby LLMs are massively parallelized computation that is pulled from Void, blasts through giant contexts in a blaze of glory, and then returns to Void, while humans continuously integrate information into blurry smudges in time, makes this thought experiment feel much more straightforward for the LLM case than for the human case. If I take two contexts with zero overlap and run them through an LLM, then whatever notion of selfhood applies to that computation does not feel like in any way more related if the computation proceeds in two parallel runs, as opposed to as an iterative process that gradually replaces contents of the same KV cache.</p>
+<p>In the end, Parfit decides that it’s easier to answer the question “is Person X <em>more</em> me or <em>less</em> me than Person Y?” and so avoids being pinned down on a yes or no answer to whether Person X or Y <em>is</em> me. His continuous notion of self-hood is a bit tricky to wrap your head around. It’s easy to intuit what it means for a person to be more <em>like</em> me than someone else. It’s much harder to say that they <em>are</em> me to a greater or lesser degree than another person. The one exception where this intuition isn’t strange is personal identity across time (me-two-days-from-now does feel like they are more me than me-twenty-years-from-now). As philosophers of LLMs, however, we have to deal with more exotic ways of duplicating, deleting, dividing, concatenating, and merging entities, where it seems like there might be cases where you do want to distinguish between “this other entity <em>is</em> me” and “this other entity is very close to me but not exactly me”.</p>
+<h3 id="what-does-this-say-about-normative-ethics">What does this say about normative ethics?</h3>
+<p>At the end of the day, <em>Reasons and Persons</em> is a moral philosophy text. And although the question of whether a caterpillar is the same entity as the butterfly it turns into is a fun one to debate at dinner, ultimately the reason why Parfit is so interested in defining persons is because a lot of moral theories don’t make sense without them. For example, many moral systems require some<em>one</em> to blame. Parfit is a consequentialist, he doesn’t especially care about whether people deserve things (though he does have a chapter on the topic, for completeness), but since he writes a lot about what a <em>self-interested consequentialist</em> would do, it’s important that the word <em>self</em> is actually a well-defined one. It’s also important because a lot of normative theories disagree based on whether suffering and pleasure are transferable between persons. Many moral theories contraindicate making one person suffer to benefit another. But by these same theories, making yourself suffer at one time in order to have a pleasurable experience later is entirely unproblematic. So if it turns out that — as Parfit argues — a <em>self</em> isn’t as clear-cut a boundary as one might have initially thought, moral theories that make different assessments of events based on whether they concern one contiguous self or multiple may struggle to justify this distinction.</p>
+<p>If we ever get to a point where sequence models acquire moral patienthood, they will then also take on deep ethical ramifications. Some answers to these questions of personhood, for example, amount to determining whether hitting the reset button on your chat history is tantamount to murder.</p>
+<hr />
+<p><a name="bad-example">The bad argument against consequentialism.</a> One famous (bad) example of this type of argument against utilitarianism is the homicidal doctor who, in a macabre variation of the trolley problem, secretly murders a healthy patient (say, who’s in hospital to treat a sprained ankle) in order to harvest his organs and save five other people’s lives. Killing people who would otherwise live long and happy lives is morally repulsive, the intuition goes, and so any moral system under which this is not only acceptable but something you are <em>morally obligated</em> to do is clearly wrong somehow.</p>
+<p>But no reasonably intelligent healthcare professional would ever actually play this game of musical organs. If word gets out that getting your cast taken off could result in you being hacked up and sold for parts to dialysis patients if the QALYs are aligned, people will quickly stop seeking medical care and start dying of infected wounds again. The subsequent breakdown in social order would have very large negative utility under most people’s notions of ’utility’, and so even a small probability of this happening would generally be enough to dissuade even the most consequentialist surgeon from turning patients into organ donors willy-nilly. There are lots of similar examples where actions which are locally beneficial but carry some probability of the complete breakdown of social order are touted as examples of “failures” of utilitarianism, and they are bad examples for the same reason as the homicidal doctor is, in that they just show that your interlocutor is bad at multiplying small numbers by large ones.</p>
+</div></div>
+
+    <hr>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+                    <ul class="list-inline text-center">
+                        <li>
+                            <a href="https://scholar.google.co.uk/citations?user=_JMpZh0AAAAJ&hl=en">
+                                <span class="fa-stack fa-lg">
+                                <i class="fa fa-circle fa-stack-2x"></i>
+                                <i class="fa-brands fa-google-scholar fa-stack-1x fa-inverse"></i>
+                            </span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="http://twitter.com/clarelyle">
+                                <span class="fa-stack fa-lg">
+                                    <i class="fa fa-circle fa-stack-2x"></i>
+                                    <i class="fa fa-brands fa-twitter fa-stack-1x fa-inverse"></i>
+                                </span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="http://linkedin.com/in/clarelyle">
+                                <span class="fa-stack fa-lg">
+                                    <i class="fa fa-circle fa-stack-2x"></i>
+                                    <i class="fa fa-brands fa-linkedin fa-stack-1x fa-inverse"></i>
+                                </span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="http://github.com/clareification">
+                                <span class="fa-stack fa-lg">
+                                    <i class="fa fa-circle fa-stack-2x"></i>
+                                    <i class="fa fa-brands fa-github fa-stack-1x fa-inverse"></i>
+                                </span>
+                            </a>
+                        </li>
+                    </ul>
+                    
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- jQuery -->
+    <script src="js/jquery.js"></script>
+
+    <!-- Bootstrap Core JavaScript -->
+    <script src="js/bootstrap.min.js"></script>
+
+    <!-- Custom Theme JavaScript -->
+    <script src="js/clean-blog.min.js"></script>
+
+</body>
+
+</html>
