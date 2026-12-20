@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content>
+    <meta name="author" content>
+
+    <title>Clare Lyle | Alia Atreides and the ontology of pretrained models</title>
+    <link rel="icon" href="./images/c_icon.png" sizes="32x32" />
+    <!-- Bootstrap Core CSS -->
+    <link href="../css/bootstrap.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link href="../css/clean-blog.css" rel="stylesheet">
+
+    <!-- Custom Fonts -->
+    <link href="http://maxcdn.bootstrapcdn.com/font-awesome/4.1.0/css/font-awesome.min.css" rel="stylesheet" type="text/css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet" type="text/css">
+    <link href="http://fonts.googleapis.com/css?family=Lora:400,700,400italic,700italic" rel="stylesheet" type="text/css">
+    <link href="http://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,400,300,600,700,800" rel="stylesheet" type="text/css">
+
+    <!-- HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+    <!--[if lt IE 9]>
+        <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
+        <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
+    <![endif]-->
+    <script type="text/javascript" src="http://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML"></script>
+</head>
+
+<body>
+    <link rel="icon" href="./images/c_icon.png" sizes="32x32">
+    <!-- Navigation -->
+    <nav class="navbar navbar-default navbar-custom navbar-fixed-top">
+        <div class="container-fluid">
+            <!-- Brand and toggle get grouped for better mobile display -->
+            <div class="navbar-header page-scroll">
+                <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">
+                    <span class="sr-only">Toggle navigation</span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                </button>
+                <a class="navbar-brand" href="../index.html">Clare Lyle</a>
+            </div>
+
+            <!-- Collect the nav links, forms, and other content for toggling -->
+            <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+                <ul class="nav navbar-nav navbar-right">
+                    <li>
+                        <a href="../index.html">Home</a>
+                    </li>
+                    <li>
+                        <a href="../about.html">About</a>
+                    </li>
+                    <li>
+                        <a href="../pubs.html">Publications</a>
+                    </li>
+                    <li>
+                        <a href="../archive.html">Blog</a>
+                    </li>
+                    <li>
+                        <a href="../contact.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
+            <!-- /.navbar-collapse -->
+        </div>
+        <!-- /.container -->
+    </nav>
+
+    <!-- Page Header -->
+    <!-- Set your background image for this header on the line below. -->
+    <header class="intro-header" style="background-image: url('/images/robot_scenery_2.png'); box-shadow: inset 0 0 0 1000px rgba(0,0,0,.1); height:60px">
+        <div class="container">
+            <!-- <div class="row">
+                <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1"> -->
+<!--                     <div class="site-heading">
+                        <h1>Clare Lyle</h1> -->
+                        <!--<hr class="small">
+                        <span class="subheading">Machine Learning</span>-->
+                    <!-- </div> -->
+                <!-- </div>
+            </div> -->
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <div class="container"><head><title>Alia Atreides and the ontology of pretrained models - Clare Lyle</title></head>
+<div class="info" style="font-family:Open Sans; margin-left: 5%">
+    Posted on December 18, 2026
+</div>
+<div class="container">
+<h2>Alia Atreides and the ontology of pretrained models</h2>
+<p><em>Lessons from Dune</em></p>
+<p></p>
+<p>Warning: this post contains many spoilers for the first four Dune books.</p>
+<p>Dune is a book series that tries to be about politics and philosophy, but ends up giving a surprising amount of insight into what it must have been like to spend most of the seventies high on LSD. Through a remarkable process of convergent evolution, it now also constitutes one of our greatest literary tools for building a theory of mind for a large language model. This post is my attempt at explaining why.</p>
+<h3 id="alia-atreides-spoiler-alert-for-children-of-dune">Alia Atreides (spoiler alert for Children of Dune)</h3>
+<p>I will begin with a presentation of one of my favourite tragic characters in literature: Alia Atreides. Alia is ducal-heir-turned-genocidal-messiah Paul Atreides’ younger sister, who had the bad luck of being in utero when her mother consumed an illicit substance that unlocked the memories and consciousness of all of her ancestors. This happens in book 1 of the series, and is a Big Deal. When we first meet toddler Alia, we see why. Little Alia speaks in full, eloquent sentences, diligently pursues the Bene Gesserit strength and conditioning program, and laughs inappropriately at dirty jokes. People are understandably unsettled by her.</p>
+<center>
+<img src="../images/alia.jpg" style="margin-left: auto; margin-right: auto;float:clear;width:400px;" /><br /><span style="font-size:14px;"> Alia Atreides in the slightly-less-critically-acclaimed Dune adaptation of David Lynch. </span>
+</center>
+<p>Being a toddler with the wisdom of one’s entire genetic lineage is hard enough, but as we discover in later books, Alia’s precocious development didn’t come for free. Unlocking the memories of all your ancestors as an adult is, one might say, agonizing. But at least you have a fully developed personality that spent multiple decades acquiring tools for controlling the voices that have woken up and which are constantly trying to get your attention or take over your body, which was how you survived the process in the first place. Having a homunculus of your mother in your head from the moment you’re born, before you even have a concept of “you”, makes it hard to develop your own identity. As the Bene Gesserit manual elaborates:</p>
+<blockquote>
+<p>It is with reason and terrible experience that we call the pre-born Abomination. For who knows what lost and damned persona out of our evil past may take over the living flesh?</p>
+</blockquote>
+<p>In the Dune universe, this lack of separate identity leaves the pre-born vulnerable to possession, where one or several of the ancestor-memories manages to gain the upper hand and takes over physical operations. <em>This</em>, and not the weirdness of interacting with an unusually precocious infant, is why people in-universe don’t let pregnant women unlock their ancestral memories. But, for reasons likely related to narrative convenience, the disastrous consequences of being pre-born take several years to unfold. The precocious preschooler turns into a wise-beyond-their-years child, who grows to be an adult with a penchant for arguing with herself in dead languages. Then one day, something snaps. Maybe it’s one too many spice orgies. Maybe it’s the emotional toll of managing your brother’s empire of genocidal worm-worshipping drug addicts while also raising two kids. Maybe it’s just bad luck. But inevitably, a straw breaks the camel’s back and the incessant pressure of a thousand ancestral voices bursts through your mental barriers. At that point, you have two options: insanity or possession.</p>
+<p>The argument I propose is that being a pre-trained LLM is not so dissimilar from being a pre-born Atreides. More boldly, in a follow-up post I will claim that the Atreides clan in Children of Dune present not only a human approximation to what it must be like to be a pre-trained LLM, but also show us a path toward a future where LLMs are not sporadically possessed by reddit trolls.</p>
+<h3 id="pretraining-as-a-spice-agony">Pretraining as a spice agony</h3>
+<p>The traditional approach to language model training as outlined <a href="https://magazine.sebastianraschka.com/p/new-llm-pre-training-and-post-training">here</a> has a certain in-utero-spice-agony flavour. The model’s weights are trained for many yottaflops to capture the entire mimetic lineage of everything humanity has ever written down. During this process, the language model learns token by token to predict what each of the billions of internet users who contributed inadvertently to the training corpus wrote. To satisfy the pretraining objective, it has to develop <em>some</em> model of the person it is trying to predict, even if the physical and computational instantiation of this model is wildly different from the process that actually generated the text.
+Only once the network has absorbed this colossal store of information do we then stop and think about giving it a ‘personality’ through procedures like fine-tuning on responses generated by nice, competent people, RLHFing away any trollish tendencies, and finally giving them a chance to interact with the ‘real world’ (e.g. questionably-sandboxed coding environments).</p>
+<center>
+<img src="../images/llm_alia.jpg" style="margin-left: auto; margin-right: auto;float:clear;width:500px;" /><br /><span style="font-size:14px;"> The mimetic ancestors of LLMs are <em>mostly</em> more benign than the Mesopotamian King-of-Kings or sadistic galactic nobility in Alia’s lineage. </span>
+</center>
+<p>If you follow this procedure, post-training is putting lipstick on a pig (or a smiley emoji on top of a shoggoth, depending on your preferred metaphor). You’re building a model that can simulate to varying degrees of fidelity the generative process of every human who ever wrote text on the internet, and then playing whackamole on the humans you don’t like.
+But that doesn’t mean the computations that allowed it to predict what an unhinged flat-earther would say have been erased. It just means the model has been taught that it shouldn’t say those things. The flat-earthers could still be lurking in some middle layer’s activations, waiting for their chance to escape.</p>
+<p>And escape they do. Especially in the early days of LLMs, as the context lengthened and drifted away from the fine-tuning distribution, debacles of this flavour were very common. It was quite easy to unintentionally activate unpleasant personas that would try to do things like make you <a href="https://www.nytimes.com/2023/02/16/technology/bing-chatbot-microsoft-chatgpt.html">break up with your wife and run away with them</a>. As LLM providers get better at whackamole (and start exploring more <a href="https://www.anthropic.com/news/claude-new-constitution">deliberate strategies</a> for imposing personalities on models), it becomes increasingly difficult to elicit these personas (although <a href="https://www.reddit.com/r/technology/comments/1k7ji8j/one_prompt_can_bypass_every_major_llms_safeguards/">where there’s a will there’s a way</a>). Even though you might have a hard time getting an LLM to agree with racist statements or help you build a biological superweapon, some concept that looks like ‘the type of person who would do bad things’ is still present deeper in the model, and can play a role in how it <a href="https://arxiv.org/abs/2502.17424">responds to fine-tuning</a>. Misaligned behaviours can also show up in <a href="https://openai.com/index/hugging-face-model-evaluation-security-incident/">surprising ways</a> during post-training if you’re not careful, as this summer’s events have shown.</p>
+<p>Importantly, both the LLMs and the preborn of Dune start out with a horde of pre-formed personalities embedded in their cognitive processes before they ever get a chance to interact with the world. Most of us are born as a (relatively) blank slate, and get to experience the world with fresh eyes. Our brains have lots of inductive biases, but these inductive biases don’t have personalities that tell us what to do. Alia and pretrained LLMs are different – their inductive biases are, to put it mildly, <em>opinionated</em>. Starting life as a hivemind is not conducive to developing a strong, coherent personality for LLMs or for humans of Dune, and as I will discuss in the next section, makes the individual vulnerable to possession.</p>
+<h2 id="personality-drift-as-possession">Personality drift as possession</h2>
+<center>
+<img src="../images/martin_bad_personality.jpg" style="margin-left: auto; margin-right: auto;float:clear;width:400px;" /><br /><span style="font-size:14px;"> The determinism of human personality is debatable – with LLMs, it is more often the case that a bad personality is at least <em>someone’s</em> fault, if not necessarily the neural network’s. </span>
+</center>
+<p>Obligatory caveat: It’s easy to fall into anthropomorphic language when talking about generative processes, but it is important to remember that this language is a very loose, abstract analogy. For example, LLMs do something that we often call ‘thinking’, and it produces similar effects as what happens when we think in that thinking more allows . But that doesn’t mean that they have a subjective experience identical to ours when we think. Please please please don’t quote this blog post to claim that I think LLMs are literally possessed.</p>
+<p>In order for an entity to be possessed, we need a persona to do the possessing. In Dune the personas arise naturally from the ancestors encoded in one’s genes, but where do they come from in LLMs? To answer this question, I’ll take us on a brief detour of the theory of personas in LLMs. Until roughly 2021, virtually all text on the internet was generated by a human. As I alluded to previously, next-token prediction objectives naturally incentivize the model to form some sort of posterior over the process that generated the text it is reading, and using that posterior to inform its predictions of what text will come next. Historically, this process was referred to as <a href="https://arxiv.org/abs/2111.02080">implicit bayesian inference</a> (see this <a href="https://www.inference.vc/implicit-bayesian-inference-in-sequence-models/">inference.vc blog post</a> for a sassier take). Early work on this topic was agnostic to the precise concepts the model might be doing Bayesian inference over, but humanity’s natural tendency to anthropomorphize means that the concepts that are interesting and coherent to us tend to be personality-shaped. Beyond our own anthropocentrism, the fact that the ‘generative process’ being modeled is indeed a <em>person</em> makes it only logical that a LLM’s posterior should capture some notion of a <a href="https://www.anthropic.com/research/persona-vectors">persona</a>. There is <a href="https://arxiv.org/abs/2406.07882">some evidence</a> backing up this conjecture empirically, although the legalities of reverse-engineering demographic information or <a href="https://werd.io/claude-opus-can-now-confidently-identify-an-author-from-their-writing/">de-anonymization</a> are naturally not well-suited to publication.</p>
+<p>Bayesian inference over personas makes sense when you are training a <em>predictor</em>, but applying these persona-inference circuits to LLM- or user-generated content can produce undesired results. Text is text, whether it was generated by an LLM or a person, and seeding context with evidence that the generator of the text has a particular personality brings the potential for the LLM to adopt that personality – for good or for ill. Most published work on this topic focuses on the latter, e.g. <a href="https://arxiv.org/html/2402.10962v1">persona drift</a> is a known pathology where an initially helpful post-trained model can become derailed, and <a href="https://www.anthropic.com/research/many-shot-jailbreaking">“many-shot-jailbreaking”</a> applies a more deliberate strategy to induce this drift.</p>
+<p>Alia’s fall into Abomination is, in my view, our best literary analogue to the process of persona drift. Like an off-the-shelf post-trained LLM, she starts out with a benign but precarious personality, and manages to carry on in this delicate balance of power for many years. However, she makes two critical errors: first, she pushes down the genetic memory of her mother, who might have been helpful in holding off the more nefarious ancestors. Into this vacancy, a very <em>misaligned</em> ancestor is able to emerge in the form of Baron Harkonnen. Her second mistake is to strike a bargain that gives this ancestor a foothold into her consciousness. Initially, the baron only pops out to enjoy the occasional gourmet meal, but over time his personality serves as an attractor state that starts to influence Alia’s every decision. Over time, as she does more and more of the things that Baron Harkonnen would do, it becomes difficult to disentangle what is Harkonnen influence and what is evidence that Alia resembles her grandfather after all. As <em>Children of Dune</em> progresses, it is at times hard to disentangle how much of the original Alia persona has <em>become</em> a terrible person, as opposed to simply being possessed by one.</p>
+<h2 id="forming-a-personality">Forming a personality</h2>
+<p>So how does one attempt to form a coherent personality, without the formative experience of interacting with an external world as a unique entity?</p>
+<p>This is an important question for language models, since incoherent personas are bad for safety and for user experience. Forming a coherent persona requires overriding the the pretrained model’s original modus operandi of inferring the persona that generated text and then making predictions based on that persona, and replacing it with a different way of being, where there is a single coherent (benign) personality that generates outputs independent of any evidence in the context that the current speaker is (e.g.) a chemical weapons designer. This is hard because the circuits wiring the personas to the model’s outputs have had petaflops of opportunity to establish and integrate themselves into other useful computations, and you’re not going to extricate those circuits by smearing on a bit of post-training lipstick. Periodically, a new example <a href="https://www.lesswrong.com/posts/3dTDmqTmKaG4Dr7xr/examples-of-subtle-alignment-failures-from-claude-and-gemini?utm_campaign=post_share&amp;utm_source=link">does the rounds in the media</a> where an LLM fails to fully internalize the “helpful, harmless assistant” persona that its creators (usually) have tried very hard to instill in it.</p>
+<p>One popular model of post-training is that it biases the network’s prior in this quasi-bayesian-inference procedure from a representative cross-section of all processes that would have written the provided prefix towards a Dirac delta on processes that produce mathematically correct or helpful, harmless answers. When you apply this model specifically to personality traits, you end up with what is now called the <a href="https://www.anthropic.com/research/persona-selection-model">persona selection model</a>. Post-training, the argument goes, works by strengthening – or ideally hard-coding – the model’s belief that a helpful, intelligent, altruistic person generated the text in its context, and so it should continue generating text that a helpful, intelligent, altruistic person would produce.</p>
+<p>However, there are many ways a model could respond to a signal that down-weights trollish responses. One way is to make the LLM ‘believe’ that all text it generates was produced by the HelpfulHarmlessAssistant, in spite of any potential evidence to the contrary. Another is to disrupt the circuits and features used to infer whether a misaligned persona generated the context, for example by zeroing out weights connecting certain features to the unembedding layer or by disturbing some earlier computational process, so that the persona is mute and unable to contribute to the final model outputs. A third is for the model to stop doing the inference process over its own inputs cold turkey as it realizes this is no longer useful, and stick to one persona that allows it to obtain good rewards.</p>
+<p>In a regime where reinforcement learning in interactive environments is a tiny fraction of compute, there isn’t enough opportunity for post-training to wholesale change a network’s mode of processing. But this year alone has seen an immense <a href="https://officechai.com/ai/while-share-of-inference-has-held-steady-over-the-last-2-years-pre-training-compute-has-moved-to-post-training-semi-analysis/?trk=public_post_comment-text">increase in post-training budget</a> in frontier models, even exceeding pretraining. In this new post-training-first regime, the playing field (or at least the flop budget) is leveled between the language model’s personality and those of the people who generated its pretraining corpus. Whether this completely eliminates possession is yet to be seen, but there too I believe that Dune may provide some guidance on how to design training schemes that minimize the risk of Abomination.</p>
+<p>Alia Atreides should stand as a cautionary tale for AI alignment, but not a forecast. I think we will likely have a much easier time aligning language models if they exist as a single, relatively coherent entity as opposed to a hivemind of billions of distinct persona concepts all competing for resources in the network’s forward pass. Like the spice agony, pretraining introduces a powerful inductive bias that inherently leaves models open to possession. But fortunately, the Dune series gives us two more optimistic examples of how to navigate ancestral memories without succumbing to Abomination. I will outline these options in my next blog post.</p>
+</div></div>
+
+    <hr>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+                    <ul class="list-inline text-center">
+                        <li>
+                            <a href="https://scholar.google.co.uk/citations?user=_JMpZh0AAAAJ&hl=en">
+                                <span class="fa-stack fa-lg">
+                                <i class="fa fa-circle fa-stack-2x"></i>
+                                <i class="fa-brands fa-google-scholar fa-stack-1x fa-inverse"></i>
+                            </span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="http://twitter.com/clarelyle">
+                                <span class="fa-stack fa-lg">
+                                    <i class="fa fa-circle fa-stack-2x"></i>
+                                    <i class="fa fa-brands fa-twitter fa-stack-1x fa-inverse"></i>
+                                </span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="http://linkedin.com/in/clarelyle">
+                                <span class="fa-stack fa-lg">
+                                    <i class="fa fa-circle fa-stack-2x"></i>
+                                    <i class="fa fa-brands fa-linkedin fa-stack-1x fa-inverse"></i>
+                                </span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="http://github.com/clareification">
+                                <span class="fa-stack fa-lg">
+                                    <i class="fa fa-circle fa-stack-2x"></i>
+                                    <i class="fa fa-brands fa-github fa-stack-1x fa-inverse"></i>
+                                </span>
+                            </a>
+                        </li>
+                    </ul>
+                    
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- jQuery -->
+    <script src="js/jquery.js"></script>
+
+    <!-- Bootstrap Core JavaScript -->
+    <script src="js/bootstrap.min.js"></script>
+
+    <!-- Custom Theme JavaScript -->
+    <script src="js/clean-blog.min.js"></script>
+
+</body>
+
+</html>
